@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "I4BKXsYBDHE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\AshishGupta\\OneDrive - Avocado Labs India Private Limited\\Documents\\.net\\PhotonChatbot.Api\\PhotonChatbot.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\AshishGupta\\.nuget\\packages\\microsoft.identitymodel.abstractions\\7.5.1\\microsoft.identitymodel.abstractions.7.5.1.nupkg.sha512",
+    "C:\\Users\\AshishGupta\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\7.5.1\\microsoft.identitymodel.jsonwebtokens.7.5.1.nupkg.sha512",
+    "C:\\Users\\AshishGupta\\.nuget\\packages\\microsoft.identitymodel.logging\\7.5.1\\microsoft.identitymodel.logging.7.5.1.nupkg.sha512",
+    "C:\\Users\\AshishGupta\\.nuget\\packages\\microsoft.identitymodel.tokens\\7.5.1\\microsoft.identitymodel.tokens.7.5.1.nupkg.sha512",
+    "C:\\Users\\AshishGupta\\.nuget\\packages\\system.identitymodel.tokens.jwt\\7.5.1\\system.identitymodel.tokens.jwt.7.5.1.nupkg.sha512"
+  ],
+  "logs": []
+}
